@@ -1,0 +1,8 @@
+[workspace]
+resolver = "2"
+members = [
+     "vte4",
+     "vte4/sys",
+]
+
+exclude = ["gir"]
